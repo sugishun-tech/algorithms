@@ -1,0 +1,9 @@
+include README.md LICENSE NOTICE.md CITATION.cff CHANGELOG.md VERIFICATION.md CONTRIBUTING.md
+include requirements.txt requirements-dev.txt environment.yml Makefile Dockerfile mkdocs.yml
+recursive-include .github *.yml
+recursive-include docs *.md
+recursive-include examples *.py *.md
+recursive-include notebooks *.ipynb *.md
+recursive-include scripts *.py
+recursive-include tests *.py
+recursive-include src/applied_modeling py.typed

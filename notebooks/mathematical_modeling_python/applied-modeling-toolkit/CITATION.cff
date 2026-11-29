@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository and the source textbook identified in NOTICE.md."
+title: "Applied Modeling Toolkit"
+type: software
+authors:
+  - name: "sugishun-tech"
+version: 0.1.0
+date-released: 2026-07-31
+license: MIT
+repository-code: "https://github.com/sugishun-tech/applied-modeling-toolkit"
+keywords:
+  - mathematical modeling
+  - applied mathematics
+  - scientific Python
+  - optimization
+  - dynamical systems
+  - stochastic processes
+  - simulation
+references:
+  - type: book
+    title: "Mathematical Modeling"
+    authors:
+      - family-names: "Meerschaert"
+        given-names: "Mark M."
+    edition: "4"
+    year: 2013
+    publisher:
+      name: "Academic Press"
+    isbn: "978-0-12-386912-8"

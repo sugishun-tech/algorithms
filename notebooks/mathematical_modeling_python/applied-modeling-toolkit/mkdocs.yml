@@ -1,0 +1,16 @@
+site_name: Applied Modeling Toolkit
+site_description: Reusable scientific-Python building blocks for mathematical modeling
+repo_url: https://github.com/sugishun-tech/applied-modeling-toolkit
+repo_name: sugishun-tech/applied-modeling-toolkit
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Book mapping: book_mapping.md
+  - API overview: api.md
+  - Design and verification: design.md
+markdown_extensions:
+  - tables
+  - fenced_code
+  - toc:
+      permalink: true
